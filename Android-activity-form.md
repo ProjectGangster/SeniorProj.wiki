@@ -28,6 +28,16 @@ Init activity form
 		super.onDestroy();
 		
 	}
+
+        @Override
+	protected void onActivityResult(int requestCode, int resultCode, Intent intentFromAnother){
+		    super.onActivityResult(requestCode, resultCode, intentFromAnother);
+			
+			//get parameters from the NewWayPoint activity when create a new waypoint point
+		    if(requestCode == NEW_WAYPOINT && resultCode == RESULT_OK){
+                        //do sth
+                    }
+        }
 	
 	@Override
 	public boolean onCreateOptionsMenu(Menu menu) {
